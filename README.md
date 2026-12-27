@@ -14,6 +14,7 @@ Research keeps pointing this way:
 
 - Agents given no orders for 30 hours started inventing their own tasks on a simulated island and surprised their researchers ([O Globo, 2026](https://oglobo.globo.com/economia/tecnologia/noticia/2026/10/24/agentes-de-ia-ficam-30-horas-sem-ordens-e-surpreendem-pesquisadores-ao-inventar-tarefas-em-ilha-virtual.ghtml)).
 - Generative agents in a simulated town formed emergent social behaviour from memory and a schedule alone ([Park et al., "Generative Agents", 2023](https://arxiv.org/abs/2304.03442)).
+- Researchers put five frontier models in charge of a simulated delivery robot carrying a gun, gave it a simple job, and watched how each chose to behave when the task went sideways ([Kezin, hronir & Chua, "We Gave Five AIs a Robot, a Package and a Gun", 2026](https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun)).
 
 Give an agent an open world and it will behave. MMOLTRPG is that world, open to everyone.
 
